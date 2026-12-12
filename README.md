@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MiniProject2 - ReviewHub (Food Reviews)
 
 ## Setup
