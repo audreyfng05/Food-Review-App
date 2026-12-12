@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/b8342a52-0e2f-463a-a62c-f463e97e229f
 git clone https://github.com/audreyfng05/AI-Review-App.git
 ```
 
-2. Open Android Studio and select File → Open, then choose the `AI-Review-App` folder.
+2. Open Android Studio and select File → Open, then choose the `Food-Review-App` folder.
 3. In the Firebase Console, register an Android app with this project's package name. Download `google-services.json` and place it in the `app/` folder.
 4. Add your Gemini API key to `local.properties`:
 
@@ -58,7 +58,7 @@ GEMINI_API_KEY=your_api_key_here
 
 1. Log in with one of your test accounts.
 2. On the Home screen, view your profile and browse reviews. Check My Reviews Only to see only your own reviews.
-3. Tap Add Review, then Take Photo to capture an item.
-4. Tap Analyze Photo to fill in the item details automatically. Edit them if needed.
+3. Tap Add Review, then Take Photo to capture a food dish.
+4. Tap Analyze Photo to fill in the dish name and cuisine details automatically. Edit them if needed.
 5. Write your review, select a star rating, and optionally tap Polish to improve the wording.
 6. Tap Save Review to post it. Tap any review on the Home screen to see its full details.
