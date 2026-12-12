@@ -2,7 +2,7 @@
 
 This project was for COMP433. This Android app lets users photograph a food item, use AI to fill in its details, and write and share reviews. First, the user logs in, takes a photo of the food, and then the app:
 
-* Sends the photo to a multimodal LLM (Gemini) to fill in the food's title and secondary detail
+* Sends the photo to a multimodal LLM (Gemini) to fill in the dish name and cuisine automatically
 * Lets the user correct the details, write a review, and pick a 1–5 star rating
 * Polishes the review's wording with AI, adjusting the tone to match the rating
 * Saves the review to Cloud Firestore so all logged-in users can see it
@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/b8342a52-0e2f-463a-a62c-f463e97e229f
 1. Clone the repository:
 
 ```
-git clone https://github.com/audreyfng05/AI-Review-App.git
+git clone https://github.com/audreyfng05/Food-Review-App.git
 ```
 
 2. Open Android Studio and select File → Open, then choose the `Food-Review-App` folder.
@@ -35,7 +35,7 @@ git clone https://github.com/audreyfng05/AI-Review-App.git
 4. Add your Gemini API key to `local.properties`:
 
 ```
-GEMINI_API_KEY=your_api_key_here
+GEMINI_API_KEY=YOUR_API_KEY
 ```
 
 5. In Firebase Authentication, create test accounts with email and password. In Firestore, add a `users` document for each account, using the account's UID as the document ID, with fields `name`, `email`, `photo`, and `favoriteCuisine`.
