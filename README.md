@@ -62,4 +62,3 @@ GEMINI_API_KEY=your_api_key_here
 4. Tap Analyze Photo to fill in the item details automatically. Edit them if needed.
 5. Write your review, select a star rating, and optionally tap Polish to improve the wording.
 6. Tap Save Review to post it. Tap any review on the Home screen to see its full details.
->>>>>>> c722d2b8df02c2e1144e14f8c42b81511a6a3bf9
