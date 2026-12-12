@@ -1,0 +1,33 @@
+rules_version = '2';
+
+// Paste into Firebase Console -> Firestore Database -> Rules, then Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Profiles: each user can read ONLY their own profile. No writes from the app.
+    match /users/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if false;
+    }
+
+    // Reviews: any logged-in user can read all reviews.
+    match /reviews/{reviewId} {
+      allow read: if request.auth != null;
+
+      // can only create a review under your own UID, with a valid 1-5 integer rating
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.itemTitle is string
+                    && request.resource.data.itemTitle.size() > 0
+                    && request.resource.data.reviewText is string
+                    && request.resource.data.reviewText.size() > 0
+                    && request.resource.data.rating is int
+                    && request.resource.data.rating >= 1
+                    && request.resource.data.rating <= 5
+                    && request.resource.data.createdAt == request.time;
+
+      // saved reviews can't be edited or deleted from the app
+      allow update, delete: if false;
+    }
+  }
+}
