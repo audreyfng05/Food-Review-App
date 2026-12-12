@@ -38,7 +38,7 @@ git clone https://github.com/audreyfng05/AI-Review-App.git
 GEMINI_API_KEY=your_api_key_here
 ```
 
-5. In Firebase Authentication, create test accounts with email and password. In Firestore, add a `users` document for each account, using the account's UID as the document ID, with fields `name`, `email`, `photo`, and `bio`.
+5. In Firebase Authentication, create test accounts with email and password. In Firestore, add a `users` document for each account, using the account's UID as the document ID, with fields `name`, `email`, `photo`, and `favoriteCuisine`.
 6. Copy the Firestore Security Rules from `firestore.rules` into the Firebase Console.
 7. Wait for Gradle to sync. Android Studio downloads any required dependencies automatically.
 
